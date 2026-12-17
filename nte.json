@@ -277,7 +277,7 @@
 	{
         "id": 60000026,
         "name": "Elyms",
-        "weaponType": "Universal",
+        "weaponType": "Solid",
         "element": "Cosmos",
         "gender": "Female",
         "rarity": 5,
@@ -288,7 +288,7 @@
 	{
         "id": 60000027,
         "name": "Exe",
-        "weaponType": "Universal",
+        "weaponType": "Plasma",
         "element": "Chaos",
         "gender": "Male",
         "rarity": 5,
@@ -297,16 +297,26 @@
         "pmx": "Exe.pmx"
     },
 	{
-        "id": 60000034,
-        "name": "Nitsa",
-        "weaponType": "Universal",
-        "element": "Universal",
+        "id": 60000028,
+        "name": "Ellie",
+        "weaponType": "Condensate",
+        "element": "Incantation",
         "gender": "Female",
-        "rarity": 6,
+        "rarity": 5,
+        "directory": "nte/chars/Ellie",
+        "image": "nte/NTE/Ellie.png",
+        "pmx": "Ellie.pmx"
+    },
+	{
+        "id": 60000029,
+        "name": "Nitsa",
+        "weaponType": "Solid",
+        "element": "Psyche",
+        "gender": "Female",
+        "rarity": 5,
         "directory": "nte/chars/Nitsa",
         "image": "nte/NTE/Nitsa.png",
-        "pmx": "Nitsa.mmd.pmx",
-		"exception": true
+        "pmx": "Nitsa.pmx"
     },
 	{
         "id": 60000035,
